@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Vision OCR",
+  "description": "A visual tool to extract text and tables from images using Google Gemini API with CSV/Excel export capabilities.",
+  "requestFramePermissions": []
+}
